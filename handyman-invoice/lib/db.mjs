@@ -333,7 +333,7 @@ export function createStore(db) {
       if (id) {
         const existing = db.prepare("SELECT id, status FROM invoices WHERE id = ?").get(id);
         if (!existing) fail("Invoice not found", 404);
-        if (existing.status === "paid") fail("A paid invoice cannot be edited. Mark it sent first if you need to change it.", 409);
+        if (existing.status === "paid") fail("A paid invoice cannot be edited.", 409);
         db.prepare(`
           UPDATE invoices SET client_id = ?, job_id = ?, issue_date = ?, due_date = ?,
             tax_rate_bps = ?, notes = ?, updated_at = ?

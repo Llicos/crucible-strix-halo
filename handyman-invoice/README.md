@@ -39,7 +39,7 @@ Run the same `npm start` command on the machine that should keep the records. Ke
 
 To keep it running, use your process manager or a user service that starts `node server.mjs` in this folder and restarts it if it exits. Back up the SQLite file in the data directory. Copying that file is enough to move the records to another machine.
 
-A paid invoice stays locked until you mark it sent again. Draft and sent invoices can be edited.
+A paid invoice stays locked. Draft and sent invoices can be edited.
 
 ## Tests
 

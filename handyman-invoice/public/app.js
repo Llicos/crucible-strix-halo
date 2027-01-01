@@ -545,9 +545,6 @@ async function renderInvoice(id) {
     actions.push(el("button", { class: "btn", type: "button", text: "Mark paid", onClick: () => setStatus(id, "paid") }));
     actions.push(el("button", { class: "btn secondary", type: "button", text: "Back to draft", onClick: () => setStatus(id, "draft") }));
   }
-  if (invoice.status === "paid") {
-    actions.push(el("button", { class: "btn secondary", type: "button", text: "Mark sent", onClick: () => setStatus(id, "sent") }));
-  }
 
   app.replaceChildren(
     pageHead(invoice.number, `${invoice.client_name} · ${invoice.status}`, actions),
