@@ -13,6 +13,7 @@ scratch/
 # staged copy of a public tokenizer file, copied in by hand: too large for the leak guard to read
 /tools/rival/q2/tokenizer.json
 /.crucible/
+handyman-invoice/data/
 dist/
 rust/target/
 rust/target-asan/
