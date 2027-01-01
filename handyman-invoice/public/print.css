@@ -1,0 +1,40 @@
+:root { color: #1c2421; font-family: "Palatino Linotype", Palatino, "Times New Roman", serif; }
+body { margin: 0; background: #ece7dc; }
+.toolbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 18px; background: #1d2a24; color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+.toolbar a { color: white; }
+.toolbar button {
+  background: #d7a15a; color: #1d2a24; border: 0; border-radius: 8px;
+  padding: 8px 12px; font: inherit; cursor: pointer;
+}
+.sheet {
+  width: min(800px, calc(100% - 32px));
+  margin: 24px auto 48px;
+  background: white;
+  padding: 42px 48px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+.sheet-head, .bill { display: flex; justify-content: space-between; gap: 24px; }
+.kicker { letter-spacing: 0.14em; text-transform: uppercase; font-size: 12px; margin: 0; }
+h1 { margin: 4px 0 8px; font-size: 32px; }
+h2 { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 6px; }
+p { margin: 0 0 4px; }
+.meta { text-align: right; }
+.bill { margin: 28px 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { border-bottom: 1px solid #ddd4c4; padding: 8px 6px; text-align: left; }
+.num { text-align: right; }
+.totals { width: 260px; margin: 18px 0 0 auto; }
+.totals div { display: flex; justify-content: space-between; padding: 4px 0; }
+.totals .grand { border-top: 2px solid #1c2421; font-weight: 700; margin-top: 6px; padding-top: 8px; }
+.notes { margin-top: 28px; }
+.thanks { margin-top: 36px; }
+
+@media print {
+  body { background: white; }
+  .no-print { display: none !important; }
+  .sheet { width: auto; margin: 0; box-shadow: none; padding: 0; }
+}

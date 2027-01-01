@@ -1,0 +1,14 @@
+{
+  "name": "handyman-invoice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted clients, jobs, and invoices for a handyman business.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}

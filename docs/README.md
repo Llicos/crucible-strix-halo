@@ -87,6 +87,7 @@ Return to the [repository overview](../README.md).
 | [ref/README.md](../ref/README.md) | CPU references: EXL3 codec, fp64 layer oracle, prefill, and vision references |
 | [training/README.md](../training/README.md) | Draft (MTP) head training pipeline |
 | [third_party/README.md](../third_party/README.md) | Vendored third-party libraries and wrapper isolation rules |
+| [handyman-invoice/README.md](../handyman-invoice/README.md) | Self-hosted clients, jobs, and printable invoices |
 
 ## Features
 
